@@ -1,0 +1,16 @@
+{
+    "name": "benjohnson.scenemanagement",
+    "rootNamespace": "benjohnson.scenemanagement",
+    "references": [
+        "GUID:01f97c26c28d10a48837390cee68c7c7"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

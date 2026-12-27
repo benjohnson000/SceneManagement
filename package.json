@@ -1,0 +1,13 @@
+{
+  "name": "com.benjohnson.scenemanagement",
+  "version": "1.0.0",
+  "displayName": "Scene Management",
+  "description": "Additive scene management and transitioning system for Unity.",
+    "dependencies": {
+    "com.benjohnson.singleton": "1.0.0"
+  },
+  "author": {
+    "name": "Ben Johnson",
+    "url": "https://benjohnson0.itch.io/"
+  }
+}
